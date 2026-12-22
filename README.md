@@ -21,6 +21,27 @@ Rocky started as a simple Rock Paper Scissors game and grew into something much 
 - Local leaderboards.
 - A hidden Debug menu for managing player profiles.
 
+## Screenshots
+
+Here are some screenshots from Rocky 1.0.0.
+
+| Main Menu | Gameplay |
+|---|---|
+| ![Main Menu](screenshots/main-menu.png) | ![Gameplay](screenshots/gameplay.png) |
+
+| Player Profile | Achievements |
+|---|---|
+| ![Player Profile](screenshots/player-profile.png) | ![Achievements](screenshots/achievements.png) |
+
+| Challenges | Store: Achievements |
+|---|---|
+| ![Challenges](screenshots/challenges.png) | ![Store Achievements](screenshots/store-achievements.png) |
+
+| Store: Colours | Store: Styles |
+|---|---|
+| ![Store Colours](screenshots/store-colours.png) | ![Store Styles](screenshots/store-styles.png) |
+
+
 ## AI Difficulty
 
 Rocky has three difficulty levels. Each one uses a different method to choose its moves.
