@@ -4,7 +4,7 @@ A Rock Paper Scissors game built in Java.
 
 Rocky started as a simple Rock Paper Scissors game and grew into something much bigger. It now includes multiple game modes, different AI difficulties, player accounts, achievements, challenges, unlockable cosmetics, and more.
 
-**[Download Rocky 1.0.0 for Windows](https://github.com/Taj1624/Rocky/releases/tag/v1.0.0)**
+**[Download Rocky 1.0.1 for Windows](https://github.com/Taj1624/Rocky/releases/tag/v1.0.1)**
 
 ---
 
@@ -14,9 +14,10 @@ Rocky started as a simple Rock Paper Scissors game and grew into something much 
 - Three difficulty levels with different AI strategies.
 - Player accounts with passwords and saved profiles.
 - 12 achievements with exclusive cosmetic rewards.
-- 30 challenges with different difficulty levels.
+- 16 unique challenges across four challenge difficulty ratings: Easy, Medium, Hard, and Expert.
 - Unlockable name colours and styles.
-- An in-game store with a credit system.
+- An in-game store with a credit system and a dedicated Challenges section.
+- Personalized welcome message in the Store.
 - Lifetime statistics and game completion tracking.
 - Local leaderboards.
 - A hidden Debug menu for managing player profiles.
@@ -40,7 +41,6 @@ Here are some screenshots from Rocky 1.0.0.
 | Store: Colours | Store: Styles |
 |---|---|
 | ![Store Colours](screenshots/store-colours.png) | ![Store Styles](screenshots/store-styles.png) |
-
 
 ## AI Difficulty
 
@@ -98,6 +98,8 @@ There is more to unlock than just winning matches.
 
 Players can earn credits, complete achievements and challenges, and purchase cosmetics from the in-game store.
 
+Challenges can be accessed directly through Rocky's Store. Players can view three active challenges, track their progress, earn credits for completing them, and swap challenges.
+
 Each player has their own profile, which saves their progress, including:
 - Credits and purchases.
 - Achievements and challenge progress.
@@ -107,8 +109,8 @@ Each player has their own profile, which saves their progress, including:
 
 ## Installation
 
-1. Open the [Rocky 1.0.0 release page](https://github.com/Taj1624/Rocky/releases/tag/v1.0.0).
-2. Download `Rocky-v1.0.0-Windows.zip`.
+1. Open the [Rocky 1.0.1 release page](https://github.com/Taj1624/Rocky/releases/tag/v1.0.1).
+2. Download `Rocky-v1.0.1-Windows.zip`.
 3. Extract the ZIP file.
 4. Keep the folder structure intact.
 5. Open the extracted `Rocky` folder.
@@ -118,7 +120,7 @@ No separate Java installation is needed.
 
 ## Notes
 
-- Rocky 1.0.0 is currently available for Windows.
+- Rocky 1.0.1 is currently available for Windows.
 - Player profiles are not included in the download.
 - Each computer stores its own player profiles.
 - Leaderboards and statistics are local to each computer.
@@ -126,4 +128,4 @@ No separate Java installation is needed.
 
 ---
 
-**Rocky 1.0.0 | First official release**
+**Rocky 1.0.1 | Latest release**
