@@ -17,10 +17,8 @@ Rocky started as a simple Rock Paper Scissors game and grew into something much 
 - 16 unique challenges across four challenge difficulty ratings: Easy, Medium, Hard, and Expert.
 - Unlockable name colours and styles.
 - An in-game store with a credit system and a dedicated Challenges section.
-- Personalized welcome message in the Store.
 - Lifetime statistics and game completion tracking.
 - Local leaderboards.
-- A hidden Debug menu for managing player profiles.
 
 ## Screenshots
 
