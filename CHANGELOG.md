@@ -2,6 +2,29 @@
 
 All notable changes and updates to Rocky will be documented here.
 
+## [1.0.1] - December 22, 2026
+
+### Added
+- Added Challenges to Rocky's Store.
+- Added a personalized Store welcome message.
+- Reworked the challenge system with 16 unique challenges.
+- Introduced Expert challenge difficulty.
+- Updated challenge rewards.
+
+### Changed
+- Redesigned the Store menu with two columns.
+- Improved numbered menu input validation.
+- Improved challenge progress tracking.
+- Improved Survival reward handling.
+- Improved lifetime credit tracking.
+
+### Fixed
+- Fixed incorrect leaderboard rankings.
+- Fixed Endless Champion progress carrying over between runs.
+- Fixed Survival sessions not counting when voluntarily exiting.
+- Improved credit calculations to prevent numerical overflow.
+
+
 ## [1.0.0] - December 21, 2026
 
 ### Initial Release
