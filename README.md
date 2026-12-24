@@ -123,6 +123,14 @@ No separate Java installation is needed.
 - Leaderboards and statistics are local to each computer.
 - Online accounts and multiplayer are not currently supported.
 
+## Player Feedback
+
+Enjoying Rocky? Have suggestions or found a bug?
+
+I'd love to hear what you think! Your feedback helps me improve Rocky and plan future updates.
+
+[Submit Player Feedback](https://forms.gle/oRRojVnUVgq5Pde79)
+
 ---
 
 **Rocky 1.0.1 | Latest release**
