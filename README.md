@@ -16,7 +16,6 @@ Rocky started as a simple Rock Paper Scissors game and grew into something much 
 - 12 achievements with exclusive cosmetic rewards.
 - 16 unique challenges across four challenge difficulty ratings: Easy, Medium, Hard, and Expert.
 - Unlockable name colours and styles.
-- An in-game store with a credit system and a dedicated Challenges section.
 - Lifetime statistics and game completion tracking.
 - Local leaderboards.
 
