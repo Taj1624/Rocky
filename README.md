@@ -2,7 +2,7 @@
 
 A Rock Paper Scissors game built in Java.
 
-Rocky started as a simple Rock Paper Scissors game and grew into something much bigger. It now includes multiple game modes, different AI difficulties, player accounts, achievements, challenges, unlockable cosmetics, and more.
+Rocky started as a simple Rock Paper Scissors game and grew into something much bigger. It now includes multiple game modes, different "AI" difficulties, player accounts, achievements, challenges, unlockable cosmetics, and more.
 
 **[Download Rocky 1.0.1 for Windows](https://github.com/Taj1624/Rocky/releases/tag/v1.0.1)**
 
